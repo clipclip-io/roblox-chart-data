@@ -1,0 +1,825 @@
+{
+  "name": "roblox-chart-games-2026-11",
+  "title": "Roblox chart games: names, thumbnails, icons, genres and descriptions (November 2026)",
+  "description": "Aggregate measurements of every game on every chart Roblox lists (26 charts, all countries and devices), measured by ClipClip from Roblox's public data between 5 and 8 November 2026: shares and medians by group and by genre. No game is named.",
+  "homepage": "https://clipclip-io.github.io/roblox-chart-data/",
+  "version": "2026.11",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "ClipClip",
+      "path": "https://clipclip.io",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "roblox",
+    "games",
+    "thumbnails",
+    "icons",
+    "game names",
+    "genres",
+    "game descriptions",
+    "game marketing"
+  ],
+  "resources": [
+    {
+      "name": "names",
+      "path": "data/names.csv",
+      "title": "Game names, by group",
+      "description": "Words counted in each name's core: without its [tags], emojis and words like NEW or UPDATE, which is what players type to find it. Measured 2026-11-05.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "title": "Group",
+            "description": "Which games: see the groups above."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games in the group."
+          },
+          {
+            "name": "median_words",
+            "title": "Median words in the name",
+            "description": "Median number of words in the name's core."
+          },
+          {
+            "name": "median_characters",
+            "title": "Median characters",
+            "description": "Median number of characters in the name's core."
+          },
+          {
+            "name": "pct_up_to_3_words",
+            "title": "3 words or fewer",
+            "description": "Names of 3 words or fewer. Percent of the group's games."
+          },
+          {
+            "name": "pct_up_to_4_words",
+            "title": "4 words or fewer",
+            "description": "Names of 4 words or fewer. Percent of the group's games."
+          },
+          {
+            "name": "pct_one_word",
+            "title": "One word",
+            "description": "Names of a single word. Percent of the group's games."
+          },
+          {
+            "name": "pct_tag",
+            "title": "A [tag]",
+            "description": "Names carrying a tag in brackets, like [UPDATE]. Percent of the group's games."
+          },
+          {
+            "name": "pct_emoji",
+            "title": "An emoji",
+            "description": "Names carrying an emoji. Percent of the group's games."
+          },
+          {
+            "name": "pct_number",
+            "title": "A number",
+            "description": "Names whose core holds a digit. Percent of the group's games."
+          },
+          {
+            "name": "pct_page_video",
+            "title": "A page video",
+            "description": "Games with an approved video on their Roblox page. Percent of the group's games."
+          }
+        ]
+      }
+    },
+    {
+      "name": "thumbnails",
+      "path": "data/thumbnails.csv",
+      "title": "Thumbnails, by group",
+      "description": "Each game's first thumbnail, the one its page leads with, at 768×432. Code measured light and color; Claude Haiku described what each shows; 40 readings were checked by eye (logo right 40 times, words 39, people 38, bacon 39, noob 39). Measured 2026-11-06.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "title": "Group",
+            "description": "Which games: see the groups above."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games in the group."
+          },
+          {
+            "name": "read",
+            "title": "Thumbnails read",
+            "description": "Games whose first thumbnail was read."
+          },
+          {
+            "name": "median_players_online",
+            "title": "Median players online",
+            "description": "For the busiest and quietest quarters: the median number of players online when measured."
+          },
+          {
+            "name": "pct_custom_thumbnail",
+            "title": "A custom thumbnail",
+            "description": "Games with at least one approved image of their own, not Roblox's default. Percent of the group's games."
+          },
+          {
+            "name": "median_images",
+            "title": "Median images on the page",
+            "description": "Median number of images on the game's page."
+          },
+          {
+            "name": "pct_2_or_more_images",
+            "title": "2 or more images",
+            "description": "Games with 2 or more images on their page. Percent of the group's games."
+          },
+          {
+            "name": "pct_5_or_more_images",
+            "title": "5 or more images",
+            "description": "Games with 5 or more images on their page. Percent of the group's games."
+          },
+          {
+            "name": "pct_page_video",
+            "title": "A page video",
+            "description": "Games with an approved video on their Roblox page. Percent of the group's games."
+          },
+          {
+            "name": "pct_no_words_besides_logo",
+            "title": "No words besides the logo",
+            "description": "First thumbnails with no written words besides the game's logo. Percent of the group's games."
+          },
+          {
+            "name": "pct_1_to_3_words",
+            "title": "1 to 3 words",
+            "description": "First thumbnails with 1 to 3 written words besides the logo. Percent of the group's games."
+          },
+          {
+            "name": "pct_4_or_more_words",
+            "title": "4 or more words",
+            "description": "First thumbnails with 4 or more written words besides the logo. Percent of the group's games."
+          },
+          {
+            "name": "median_words_when_any",
+            "title": "Median words, when any",
+            "description": "Median number of words on the thumbnails that carry words."
+          },
+          {
+            "name": "pct_logo",
+            "title": "The game's logo or name",
+            "description": "First thumbnails with the game's own name or logo written on them. Percent of the group's games."
+          },
+          {
+            "name": "pct_words_in_bottom_strip",
+            "title": "Words in the bottom strip",
+            "description": "First thumbnails with written words in the bottom 15% of the picture, where Roblox draws the player count. Percent of the group's games."
+          },
+          {
+            "name": "pct_character",
+            "title": "A character or creature",
+            "description": "First thumbnails showing at least one character or creature. Percent of the group's games."
+          },
+          {
+            "name": "pct_expressive_face",
+            "title": "An expressive face",
+            "description": "First thumbnails with a face showing a clear emotion (shock, joy, anger, a smug grin). Percent of the group's games."
+          },
+          {
+            "name": "pct_close_up_face",
+            "title": "A close-up face",
+            "description": "First thumbnails where one face fills about a sixth of the picture or more. Percent of the group's games."
+          },
+          {
+            "name": "pct_bacon_or_noob",
+            "title": "The bacon or the noob",
+            "description": "First thumbnails showing Roblox's default bacon-hair or noob look. Percent of the group's games."
+          },
+          {
+            "name": "pct_3d_render",
+            "title": "A posed 3D render",
+            "description": "First thumbnails that are posed 3D renders. Percent of the group's games."
+          },
+          {
+            "name": "pct_gameplay_screenshot",
+            "title": "A gameplay screenshot",
+            "description": "First thumbnails that are plain gameplay screenshots. Percent of the group's games."
+          },
+          {
+            "name": "pct_2d_art",
+            "title": "2D art",
+            "description": "First thumbnails that are 2D drawings. Percent of the group's games."
+          },
+          {
+            "name": "pct_drawn_mark",
+            "title": "A drawn mark",
+            "description": "First thumbnails with a drawn mark: a glow, an arrow, a '!' or '?', money, a rarity, a versus split. Percent of the group's games."
+          },
+          {
+            "name": "pct_glow",
+            "title": "A glowing prize",
+            "description": "First thumbnails with a glowing item. Percent of the group's games."
+          },
+          {
+            "name": "pct_arrow",
+            "title": "An arrow",
+            "description": "First thumbnails with a drawn arrow. Percent of the group's games."
+          },
+          {
+            "name": "pct_first_person",
+            "title": "A first-person view",
+            "description": "First thumbnails seen through the player's own eyes: their hands or held tool come into the picture. Percent of the group's games."
+          },
+          {
+            "name": "median_brightness",
+            "title": "Median brightness (0–100)",
+            "description": "Median mean luma of the first thumbnails, 0 to 100."
+          },
+          {
+            "name": "pct_dark",
+            "title": "Dark (brightness under 35)",
+            "description": "First thumbnails with a mean brightness under 35. Percent of the group's games."
+          },
+          {
+            "name": "pct_bright",
+            "title": "Bright (55 or more)",
+            "description": "First thumbnails with a mean brightness of 55 or more. Percent of the group's games."
+          },
+          {
+            "name": "pct_quite_colorful",
+            "title": "Quite colorful or more",
+            "description": "First thumbnails at 59 or more on Hasler and Süsstrunk's colorfulness scale ('quite colorful'). Percent of the group's games."
+          }
+        ]
+      }
+    },
+    {
+      "name": "thumbnails-by-genre",
+      "path": "data/thumbnails_by_genre.csv",
+      "title": "Thumbnails, by genre",
+      "description": "Roblox's own genre labels. Same measures as the table above. Measured 2026-11-06.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "genre",
+            "title": "Genre",
+            "description": "Roblox's own genre label."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games of the genre on the charts."
+          },
+          {
+            "name": "pct_no_words_besides_logo",
+            "title": "No words besides the logo",
+            "description": "First thumbnails with no written words besides the logo. Percent of the group's games."
+          },
+          {
+            "name": "pct_logo",
+            "title": "The game's logo or name",
+            "description": "First thumbnails with the game's own name or logo. Percent of the group's games."
+          },
+          {
+            "name": "pct_character",
+            "title": "A character or creature",
+            "description": "First thumbnails showing at least one character or creature. Percent of the genre's games."
+          },
+          {
+            "name": "pct_expressive_face",
+            "title": "An expressive face",
+            "description": "First thumbnails with a face showing a clear emotion. Percent of the group's games."
+          },
+          {
+            "name": "pct_bacon_or_noob",
+            "title": "The bacon or the noob",
+            "description": "First thumbnails showing the bacon-hair or noob look. Percent of the group's games."
+          },
+          {
+            "name": "pct_3d_render",
+            "title": "A posed 3D render",
+            "description": "First thumbnails that are posed 3D renders. Percent of the group's games."
+          },
+          {
+            "name": "median_brightness",
+            "title": "Median brightness (0–100)",
+            "description": "Median mean luma, 0 to 100."
+          },
+          {
+            "name": "pct_dark",
+            "title": "Dark (brightness under 35)",
+            "description": "First thumbnails with a mean brightness under 35. Percent of the group's games."
+          }
+        ]
+      }
+    },
+    {
+      "name": "icons",
+      "path": "data/icons.csv",
+      "title": "Icons, by group",
+      "description": "Each game's icon at 512×512. Code measured light and color; Claude Haiku described what each shows. Measured 2026-11-06.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "title": "Group",
+            "description": "Which games: see the groups above."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games in the group."
+          },
+          {
+            "name": "read",
+            "title": "Icons read",
+            "description": "Games whose icon was read."
+          },
+          {
+            "name": "median_players_online",
+            "title": "Median players online",
+            "description": "For the busiest and quietest quarters: the median number of players online when measured."
+          },
+          {
+            "name": "pct_no_words_at_all",
+            "title": "No words at all",
+            "description": "Icons with no name, no words and no badge. Percent of the group's games."
+          },
+          {
+            "name": "pct_name_or_logo",
+            "title": "The game's name or logo",
+            "description": "Icons with the game's own name or logo written on them. Percent of the group's games."
+          },
+          {
+            "name": "pct_badge",
+            "title": "A badge (update, event…)",
+            "description": "Icons with a badge such as UPDATE, NEW, an event or a version. Percent of the group's games."
+          },
+          {
+            "name": "pct_face",
+            "title": "A face",
+            "description": "Icons showing a face. Percent of the group's games."
+          },
+          {
+            "name": "pct_expressive_face",
+            "title": "A face with one big emotion",
+            "description": "Icons with a face showing a clear emotion (scared, shocked, smug, angry, happy). Percent of the group's games."
+          },
+          {
+            "name": "pct_close_up_face",
+            "title": "A close-up face",
+            "description": "Icons where one face fills a large part of the square. Percent of the group's games."
+          },
+          {
+            "name": "pct_bacon_or_noob",
+            "title": "The bacon or the noob",
+            "description": "Icons showing the bacon-hair or noob look. Percent of the group's games."
+          },
+          {
+            "name": "pct_3_or_more_characters",
+            "title": "3 or more characters",
+            "description": "Icons showing three characters or more. Percent of the group's games."
+          },
+          {
+            "name": "pct_subject_over_half",
+            "title": "One subject over half the square",
+            "description": "Icons whose main subject fills over half the square. Percent of the group's games."
+          },
+          {
+            "name": "pct_cropped_by_edge",
+            "title": "Subject cut by the edge",
+            "description": "Icons whose main subject runs off the edge, as a close-up does. Percent of the group's games."
+          },
+          {
+            "name": "pct_scene_background",
+            "title": "A scene behind",
+            "description": "Icons with a scene from the game's world behind the subject. Percent of the group's games."
+          },
+          {
+            "name": "pct_3d_render",
+            "title": "A 3D render",
+            "description": "Icons that are 3D renders. Percent of the group's games."
+          },
+          {
+            "name": "median_brightness",
+            "title": "Median brightness (0–100)",
+            "description": "Median mean luma of the icons, 0 to 100."
+          },
+          {
+            "name": "pct_dark",
+            "title": "Dark (brightness under 35)",
+            "description": "Icons with a mean brightness under 35. Percent of the group's games."
+          }
+        ]
+      }
+    },
+    {
+      "name": "icons-by-genre",
+      "path": "data/icons_by_genre.csv",
+      "title": "Icons, by genre",
+      "description": "Roblox's own genre labels. Measured 2026-11-06.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "genre",
+            "title": "Genre",
+            "description": "Roblox's own genre label."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games of the genre on the charts."
+          },
+          {
+            "name": "pct_dark",
+            "title": "Dark (brightness under 35)",
+            "description": "Icons with a mean brightness under 35. Percent of the group's games."
+          },
+          {
+            "name": "pct_face",
+            "title": "A face",
+            "description": "Icons showing a face. Percent of the group's games."
+          },
+          {
+            "name": "pct_name_or_logo",
+            "title": "The game's name or logo",
+            "description": "Icons with the game's own name or logo. Percent of the group's games."
+          },
+          {
+            "name": "pct_bacon_or_noob",
+            "title": "The bacon or the noob",
+            "description": "Icons showing the bacon-hair or noob look. Percent of the group's games."
+          }
+        ]
+      }
+    },
+    {
+      "name": "genres",
+      "path": "data/genres.csv",
+      "title": "Genres on the main charts",
+      "description": "Counted on the 10 charts that rank every genre together (600 games), since Roblox's \"Trending in\" charts give each genre a fixed number of places. Players online: everyone playing one of the 919 chart games at that moment (7,719,098). Measured 2026-11-06.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "genre",
+            "title": "Genre",
+            "description": "Roblox's own genre label."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games of the genre on the main charts."
+          },
+          {
+            "name": "pct_of_games",
+            "title": "Share of the games",
+            "description": "Percent of the main charts' games."
+          },
+          {
+            "name": "players_online",
+            "title": "Players online",
+            "description": "Players in the genre's chart games at that moment."
+          },
+          {
+            "name": "pct_of_players",
+            "title": "Share of the players",
+            "description": "Percent of everyone playing a chart game at that moment."
+          },
+          {
+            "name": "median_players_online",
+            "title": "Median players per game",
+            "description": "The median game's players online at that moment."
+          }
+        ]
+      }
+    },
+    {
+      "name": "genres-of-the-hits",
+      "path": "data/genres_of_the_hits.csv",
+      "title": "Where the hits come from, by genre",
+      "description": "Games per genre among 2026's 40 biggest new games by visits, the same year's 40 with the most players at that moment, 2020–2024's 40 biggest, and the 98 games on Up-and-Coming. Measured 2026-11-06.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "genre",
+            "title": "Genre",
+            "description": "Roblox's own genre label."
+          },
+          {
+            "name": "new_top40_by_visits",
+            "title": "2026's 40 biggest (visits)",
+            "description": "Games among 2026's 40 biggest new games by visits."
+          },
+          {
+            "name": "new_top40_by_players_now",
+            "title": "2026's 40 biggest (players now)",
+            "description": "Games among the 40 games made in 2026 with the most players at that moment."
+          },
+          {
+            "name": "top40_2020_2024",
+            "title": "2020–2024's 40 biggest",
+            "description": "Games among the 40 biggest games made from 2020 to 2024, by visits."
+          },
+          {
+            "name": "up_and_coming",
+            "title": "Up-and-Coming",
+            "description": "Games on Roblox's Up-and-Coming chart."
+          }
+        ]
+      }
+    },
+    {
+      "name": "genres-by-year-made",
+      "path": "data/genres_by_year_made.csv",
+      "title": "Genres by the year the game was made",
+      "description": "Each genre's share of the main charts' games, by the year the game was made. One row per year and genre. Measured 2026-11-06.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "year_made",
+            "title": "Year made",
+            "description": "The year the game was made, or 'before 2023'."
+          },
+          {
+            "name": "year_games",
+            "title": "Games that year",
+            "description": "Main-chart games made that year."
+          },
+          {
+            "name": "genre",
+            "title": "Genre",
+            "description": "Roblox's own genre label."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games of the genre made that year."
+          },
+          {
+            "name": "pct",
+            "title": "Share",
+            "description": "Percent of the main-chart games made that year."
+          }
+        ]
+      }
+    },
+    {
+      "name": "genre-change",
+      "path": "data/genre_change.csv",
+      "title": "What's rising and what's falling",
+      "description": "Rising: a bigger share of the main-chart games made in 2026 (281) than of older ones (319), with Fisher's exact test p under 0.05, and a bigger share of 2026's 40 biggest new games than of 2020–2024's 40 biggest. Falling: the reverse. The rule was set before the numbers were read. Measured 2026-11-06.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "level",
+            "title": "Level",
+            "description": "Genre or subgenre."
+          },
+          {
+            "name": "label",
+            "title": "Genre or subgenre",
+            "description": "Roblox's own label."
+          },
+          {
+            "name": "pct_made_this_year",
+            "title": "Share, made in 2026",
+            "description": "Percent of the main-chart games made in 2026."
+          },
+          {
+            "name": "pct_made_before",
+            "title": "Share, made before",
+            "description": "Percent of the main-chart games made before 2026."
+          },
+          {
+            "name": "new_top40",
+            "title": "2026's 40 biggest",
+            "description": "Games among 2026's 40 biggest new games."
+          },
+          {
+            "name": "top40_2020_2024",
+            "title": "2020–2024's 40 biggest",
+            "description": "Games among 2020–2024's 40 biggest."
+          },
+          {
+            "name": "fisher_p",
+            "title": "Fisher's p",
+            "description": "Fisher's exact test, made in 2026 against before."
+          },
+          {
+            "name": "verdict",
+            "title": "Verdict",
+            "description": "rising, falling, or empty when neither rule holds."
+          }
+        ]
+      }
+    },
+    {
+      "name": "descriptions",
+      "path": "data/descriptions.csv",
+      "title": "Descriptions, by group",
+      "description": "Each game's description as its owner wrote it, read by code (no AI). A share can miss a feature written another way. No description is quoted. Measured 2026-11-08.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "title": "Group",
+            "description": "Which games: see the groups above."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games in the group."
+          },
+          {
+            "name": "median_players_online",
+            "title": "Median players online",
+            "description": "For the busiest and quietest quarters: the median number of players online when measured."
+          },
+          {
+            "name": "median_characters",
+            "title": "Median characters",
+            "description": "Median description length, of the 1,000 allowed."
+          },
+          {
+            "name": "median_lines",
+            "title": "Median lines",
+            "description": "Median number of lines."
+          },
+          {
+            "name": "median_first_line",
+            "title": "Median first line (characters)",
+            "description": "Median length of the first line."
+          },
+          {
+            "name": "pct_under_500",
+            "title": "Under 500 characters",
+            "description": "Descriptions under 500 characters. Percent of the group's games."
+          },
+          {
+            "name": "pct_welcome",
+            "title": "Opens with 'Welcome to'",
+            "description": "Descriptions whose first word is 'Welcome'. Percent of the group's games."
+          },
+          {
+            "name": "pct_how_to_play",
+            "title": "A 'How to Play'",
+            "description": "Descriptions with a 'How to Play' part. Percent of the group's games."
+          },
+          {
+            "name": "pct_emoji_lines",
+            "title": "3+ lines starting with an emoji",
+            "description": "Descriptions listing what you do in 3 or more lines that start with an emoji. Percent of the group's games."
+          },
+          {
+            "name": "pct_asks_like",
+            "title": "Asks for a like",
+            "description": "Descriptions asking for a like or a thumbs up. Percent of the group's games."
+          },
+          {
+            "name": "pct_asks_favorite",
+            "title": "Asks for a favorite",
+            "description": "Descriptions asking for a favorite. Percent of the group's games."
+          },
+          {
+            "name": "pct_group",
+            "title": "Mentions a group",
+            "description": "Descriptions mentioning a group or community. Percent of the group's games."
+          },
+          {
+            "name": "pct_codes",
+            "title": "Mentions codes",
+            "description": "Descriptions mentioning codes. Percent of the group's games."
+          },
+          {
+            "name": "pct_update",
+            "title": "Mentions an update",
+            "description": "Descriptions mentioning an update or patch notes. Percent of the group's games."
+          },
+          {
+            "name": "pct_tags",
+            "title": "A tag list or hashtags",
+            "description": "Descriptions with a 'tags:' list or hashtags. Percent of the group's games."
+          },
+          {
+            "name": "pct_robux",
+            "title": "Robux or free items",
+            "description": "Descriptions mentioning Robux or free items. Percent of the group's games."
+          }
+        ]
+      }
+    },
+    {
+      "name": "descriptions-by-genre",
+      "path": "data/descriptions_by_genre.csv",
+      "title": "Descriptions, by genre",
+      "description": "Roblox's own genre labels. Same measures as the table above. Measured 2026-11-08.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "genre",
+            "title": "Genre",
+            "description": "Roblox's own genre label."
+          },
+          {
+            "name": "games",
+            "title": "Games",
+            "description": "Games in the group."
+          },
+          {
+            "name": "median_characters",
+            "title": "Median characters",
+            "description": "Median description length, of the 1,000 allowed."
+          },
+          {
+            "name": "median_lines",
+            "title": "Median lines",
+            "description": "Median number of lines."
+          },
+          {
+            "name": "median_first_line",
+            "title": "Median first line (characters)",
+            "description": "Median length of the first line."
+          },
+          {
+            "name": "pct_under_500",
+            "title": "Under 500 characters",
+            "description": "Descriptions under 500 characters. Percent of the group's games."
+          },
+          {
+            "name": "pct_welcome",
+            "title": "Opens with 'Welcome to'",
+            "description": "Descriptions whose first word is 'Welcome'. Percent of the group's games."
+          },
+          {
+            "name": "pct_how_to_play",
+            "title": "A 'How to Play'",
+            "description": "Descriptions with a 'How to Play' part. Percent of the group's games."
+          },
+          {
+            "name": "pct_emoji_lines",
+            "title": "3+ lines starting with an emoji",
+            "description": "Descriptions listing what you do in 3 or more lines that start with an emoji. Percent of the group's games."
+          },
+          {
+            "name": "pct_asks_like",
+            "title": "Asks for a like",
+            "description": "Descriptions asking for a like or a thumbs up. Percent of the group's games."
+          },
+          {
+            "name": "pct_asks_favorite",
+            "title": "Asks for a favorite",
+            "description": "Descriptions asking for a favorite. Percent of the group's games."
+          },
+          {
+            "name": "pct_group",
+            "title": "Mentions a group",
+            "description": "Descriptions mentioning a group or community. Percent of the group's games."
+          },
+          {
+            "name": "pct_codes",
+            "title": "Mentions codes",
+            "description": "Descriptions mentioning codes. Percent of the group's games."
+          },
+          {
+            "name": "pct_update",
+            "title": "Mentions an update",
+            "description": "Descriptions mentioning an update or patch notes. Percent of the group's games."
+          },
+          {
+            "name": "pct_tags",
+            "title": "A tag list or hashtags",
+            "description": "Descriptions with a 'tags:' list or hashtags. Percent of the group's games."
+          },
+          {
+            "name": "pct_robux",
+            "title": "Robux or free items",
+            "description": "Descriptions mentioning Robux or free items. Percent of the group's games."
+          }
+        ]
+      }
+    }
+  ]
+}

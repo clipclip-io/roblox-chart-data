@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>ClipClip favicon: Snip peeking over its yellow line</title>
+  <!-- The small Snip (crab-small.svg) on a 32-unit grid, so it stays sharp in a browser tab at 16, 32 and 48 px:
+       its eyes get room between them, and its line sits on whole pixels at 16 px. No dark version: red and
+       yellow read on light and dark tabs alike. The founder's pick, 2026-11-04 (1 Peek, design/favicon/).
+       npm run icons (in web/) makes the site's icons from it. -->
+  <path d="M2.44 20 A14 12 0 1 1 29.56 20 Z" fill="#FF4B2E"/>
+  <ellipse cx="12.5" cy="13" rx="2.6" ry="3.8" fill="#16131F"/>
+  <ellipse cx="19.5" cy="13" rx="2.6" ry="3.8" fill="#16131F"/>
+  <rect x="1" y="20" width="30" height="6" rx="3" fill="#FFCE1F"/>
+</svg>
